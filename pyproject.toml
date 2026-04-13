@@ -21,15 +21,15 @@ classifiers = [ # https://pypi.org/classifiers/
 ]
 
 dependencies = [
-    "beautifulsoup4>=4.12.3",
-    "pandas-stubs>=2.2.3.241126",
-    "pandas>=2.2.3",
-    "attrs>=24.2.0",
-    "loguru>=0.7.2",
+    "beautifulsoup4>=4.14.3",
+    "pandas-stubs>=3.0.0.260204",
+    "pandas>=3.0.2",
+    "attrs>=26.1.0",
+    "loguru>=0.7.3",
     "geopy>=2.4.1",
-    "cachier>=3.1.2",
-    "kajihs-utils>=0.1.1",
-    "gspread>=6.1.4",
+    "cachier>=4.2.0",
+    "kajihs-utils>=0.10.3",
+    "gspread>=6.2.1",
 ]
 
 
